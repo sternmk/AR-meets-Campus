@@ -1,0 +1,48 @@
+// src/features/ar_scene/models/catalog.js
+export const CATALOG = [
+  {
+    key: "stuhl",
+    label: "Stuhl",
+    kind: "glb",
+    icon: "🪑",
+    src: "/models/Stuhl.glb",
+    scale: 1.0,
+    yOffset: 0,
+  },
+  {
+    key: "sessel",
+    label: "Sessel",
+    kind: "glb",
+    icon: "🛋️",
+    src: "/models/Sessel.glb",
+    scale: 0.5,
+    yOffset: 0,
+  },
+  // {
+  //   key: "sofa",
+  //   label: "Sofa",
+  //   kind: "glb",
+  //   icon: "🛋️",
+  //   src: "/models/sofaa.glb",
+  //   scale: 0.5,
+  //   yOffset: 0,
+  // },
+  {
+    key: "pflanze",
+    label: "Pflanze",
+    kind: "glb",
+    icon: "🪴",
+    src: "/models/TopfPflanzeEins.glb",
+    scale: 1.0,
+    yOffset: 0,
+  },
+  {
+    key: "wasserspender",
+    label: "Wasserspender",
+    kind: "glb",
+    icon: "💧",
+    src: "/models/Wasserspender.glb",
+    scale: 1.3,
+    yOffset: 0,
+  },
+];

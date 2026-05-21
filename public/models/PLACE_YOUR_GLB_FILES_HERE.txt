@@ -1,0 +1,17 @@
+Platziere deine GLB-Dateien hier:
+
+ERFORDERLICHE DATEIEN:
+- chair.glb      (für Sessel/Stühle)
+- plant.glb      (für Pflanzen/Dekoration)
+
+BEISPIEL STRUKTUR:
+public/models/
+├── chair.glb
+├── plant.glb
+└── (weitere optionale Modelle)
+
+WICHTIG:
+- Dateinamen müssen genau so heißen (Kleinbuchstaben)
+- Format: GLB (glTF Binary)
+- Platziere die Dateien direkt in diesem Ordner
+- Die App wird sie unter /models/chair.glb und /models/plant.glb laden
